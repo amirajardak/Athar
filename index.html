@@ -1,64 +1,810 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="fr">
-  <head>
+
+<head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <title>Athar</title>
+
     <link rel="icon" type="image/svg+xml" href="atharSYMBOLE.svg">
     <link rel="stylesheet" href="style.css">
+
     <script defer src="script.js"></script>
-  </head>
-  <body>
+</head>
+
+<body>
+
+    <!-- HEADER -->
     <header class="wrap header">
-      <a class="brand" href="#accueil" aria-label="ATHAR - Accueil">
-        <img src="atharSYMBOLE.svg" alt="ATHAR" width="66" height="62">
-      </a>
-      <button class="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button>
-      <nav id="nav">
-        <a href="#accueil">Accueil</a>
-        <a href="#histoire">Notre concept</a>
-        <a href="#ecosysteme">Écosystème</a><a href="#application">Application</a>
-        <a href="#contact">Contact</a></nav>
-      <a class="btn header-cta" href="#contact">Nous rejoindre ↗</a>
+
+        <a class="brand" href="#accueil" aria-label="ATHAR - Accueil">
+            <img src="atharSYMBOLE.svg"
+                 alt="ATHAR"
+                 width="66"
+                 height="62">
+        </a>
+
+        <button class="menu"
+                aria-expanded="false"
+                aria-controls="nav">
+            Menu ☰
+        </button>
+
+        <nav id="nav">
+            <a href="#accueil">Accueil</a>
+            <a href="#histoire">Notre concept</a>
+            <a href="#ecosysteme">Écosystème</a>
+            <a href="#application">Application</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="btn header-cta" href="#contact">
+            Nous rejoindre ↗
+        </a>
+
     </header>
+
     <main>
-      <section class="wrap hero" id="accueil">
-        <div>
-          <h1>Les savoir-faire d’aujourd’hui,<br> les talents de demain.</h1>
-          <p>Une plateforme qui connecte les familles, les artisans et les centres de loisirs pour créer, apprendre et transmettre ensemble.</p>
-          <a class="btn" href="#histoire">Découvrir le concept ↗</a>
+
+        <!-- HERO -->
+        <section class="wrap hero" id="accueil">
+
+            <div>
+                <h1>
+                    Les savoir-faire d’aujourd’hui,<br>
+                    les talents de demain.
+                </h1>
+
+                <p>
+                    Une plateforme qui connecte les familles,
+                    les artisans et les centres de loisirs pour
+                    créer, apprendre et transmettre ensemble.
+                </p>
+
+                <a class="btn" href="#histoire">
+                    Découvrir le concept ↗
+                </a>
+            </div>
+
+            <div class="hero-art">
+
+                <video class="arch hero-video"
+                       autoplay
+                       muted
+                       loop
+                       playsinline
+                       preload="metadata"
+                       poster="hero-poster.jpg"
+                       aria-label="Vidéo de présentation des activités créatives">
+
+                    <source src="hero-video.mp4"
+                            type="video/mp4">
+
+                </video>
+
+                <img class="circle"
+                     src="hero-outils.webp"
+                     alt="Outils artisanaux en terre cuite">
+
+            </div>
+
+        </section>
+
+
+        <!-- NOTRE HISTOIRE -->
+        <section class="story" id="histoire">
+
+            <div class="story-image">
+                <img src="story-broderie.webp"
+                     alt="Fils, tambours et ciseaux de broderie">
+            </div>
+
+            <div class="story-copy">
+
+                <p class="eyebrow">NOTRE HISTOIRE</p>
+
+                <h2>Tout commence par une rencontre.</h2>
+
+                <p>
+                    Des artisans passionnés, des familles curieuses
+                    et des centres de loisirs qui souhaitent
+                    diversifier leurs activités. Nous avons imaginé
+                    un espace pour les réunir et créer de nouvelles
+                    opportunités de transmission.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOTRE AMBITION -->
+        <section class="wrap benefits">
+
+            <p class="eyebrow">NOTRE AMBITION</p>
+
+            <h2>Pourquoi notre plateforme ?</h2>
+
+            <div class="three">
+
+                <!-- Créativité -->
+                <article>
+
+                    <svg class="value-art"
+                         viewBox="0 0 100 100"
+                         aria-hidden="true"
+                         focusable="false">
+
+                        <path pathLength="1"
+                              d="M50 80 C15 80 9 50 24 30
+                                 C40 8 76 15 83 40
+                                 C91 64 65 56 65 70
+                                 C65 80 56 84 50 80
+                                 M29 39 a5 5 0 1 0 10 0
+                                 a5 5 0 1 0 -10 0
+                                 M43 26 a5 5 0 1 0 10 0
+                                 a5 5 0 1 0 -10 0
+                                 M61 32 a5 5 0 1 0 10 0
+                                 a5 5 0 1 0 -10 0
+                                 M24 56 a5 5 0 1 0 10 0
+                                 a5 5 0 1 0 -10 0
+                                 M50 65 L79 17 L84 20
+                                 L57 69 Q49 82 45 77 Z"/>
+
+                    </svg>
+
+                    <h3>Créativité</h3>
+
+                    <p>
+                        Éveiller la curiosité et découvrir
+                        de nouvelles disciplines.
+                    </p>
+
+                </article>
+
+
+                <!-- Transmission -->
+                <article>
+
+                    <svg class="value-art"
+                         viewBox="0 0 100 100"
+                         aria-hidden="true"
+                         focusable="false">
+
+                        <path pathLength="1"
+                              d="M10 75 L25 55
+                                 Q32 48 42 52
+                                 L54 58 Q60 65 52 67
+                                 L39 62 M25 55 L16 45
+                                 M10 75 L26 88 L43 76
+                                 L65 75 Q73 74 88 59
+                                 Q93 52 85 51
+                                 L66 64 L53 66
+                                 M50 44 C12 22 42 4 50 23
+                                 C62 4 90 23 50 44 Z"/>
+
+                    </svg>
+
+                    <h3>Transmission</h3>
+
+                    <p>
+                        Valoriser les savoir-faire et les
+                        partager entre générations.
+                    </p>
+
+                </article>
+
+
+                <!-- Connexion -->
+                <article>
+
+                    <svg class="value-art"
+                         viewBox="0 0 100 100"
+                         aria-hidden="true"
+                         focusable="false">
+
+                        <path pathLength="1"
+                              d="M50 16 a9 9 0 1 1 0 18
+                                 a9 9 0 1 1 0 -18
+                                 M20 35 a8 8 0 1 1 0 16
+                                 a8 8 0 1 1 0 -16
+                                 M80 35 a8 8 0 1 1 0 16
+                                 a8 8 0 1 1 0 -16
+                                 M35 65V52
+                                 Q35 39 50 39
+                                 Q65 39 65 52V65
+                                 M7 79V67
+                                 Q7 55 20 55
+                                 Q33 55 35 65
+                                 L50 77 L65 65
+                                 Q67 55 80 55
+                                 Q93 55 93 67V79"/>
+
+                    </svg>
+
+                    <h3>Connexion</h3>
+
+                    <p>
+                        Créer des rencontres et des
+                        opportunités locales.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOTRE ÉCOSYSTÈME -->
+        <section class="ecosystem" id="ecosysteme">
+
+            <div class="wrap">
+
+                <p class="eyebrow">TROIS UNIVERS</p>
+
+                <h2>Notre écosystème</h2>
+
+                <div class="three cards">
+
+                    <!-- Parents -->
+                    <article>
+
+                        <img src="ecosysteme-parents.webp"
+                             alt="Enfants participant à un atelier de peinture"
+                             loading="lazy">
+
+                        <div>
+                            <h3>Parents</h3>
+
+                            <p>
+                                Offrez à vos enfants des
+                                expériences enrichissantes.
+                            </p>
+                        </div>
+
+                        <a class="btn white" href="#parents">
+                            Découvrir ↗
+                        </a>
+
+                    </article>
+
+
+                    <!-- Artisans -->
+                    <article>
+
+                        <img src="ecosysteme-artisans.webp"
+                             alt="Artiste réalisant un dessin à son bureau"
+                             loading="lazy">
+
+                        <div>
+                            <h3>Artisans</h3>
+
+                            <p>
+                                Partagez votre passion et
+                                développez votre activité.
+                            </p>
+                        </div>
+
+                        <a class="btn white" href="#artisans">
+                            Découvrir ↗
+                        </a>
+
+                    </article>
+
+
+                    <!-- Gestionnaires -->
+                    <article>
+
+                        <img src="ecosysteme-gestionnaires.webp"
+                             alt="Atelier de peinture équipé de chevalets"
+                             loading="lazy">
+
+                        <div>
+                            <h3>Gestionnaires</h3>
+
+                            <p>
+                                Donnez vie à vos espaces
+                                et à vos programmes.
+                            </p>
+                        </div>
+
+                        <a class="btn white" href="#centres">
+                            Découvrir ↗
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOTRE SOLUTION -->
+        <section class="wrap services" id="fonctionnement">
+
+            <p class="eyebrow">NOTRE SOLUTION</p>
+
+            <h2>Une plateforme, plusieurs possibilités.</h2>
+
+
+            <!-- Découvrir des ateliers -->
+            <article id="parents">
+
+                <img src="solution-atelier.webp"
+                     alt="Atelier artistique lumineux avec tables et fournitures"
+                     loading="lazy">
+
+                <div>
+
+                    <h3>Découvrir des ateliers</h3>
+
+                    <p>
+                        Explorez les activités, choisissez
+                        un atelier adapté et réservez
+                        votre expérience.
+                    </p>
+
+                    <a class="btn" href="#contact">
+                        En savoir plus ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Partager son savoir-faire -->
+            <article id="artisans">
+
+                <img src="solution-creations.webp"
+                     alt="Collection de bols et objets en céramique artisanale"
+                     loading="lazy">
+
+                <div>
+
+                    <h3>Partager son savoir-faire</h3>
+
+                    <p>
+                        Créez votre profil, trouvez un espace,
+                        proposez vos ateliers et valorisez
+                        vos créations.
+                    </p>
+
+                    <a class="btn" href="#contact">
+                        En savoir plus ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Donner vie aux espaces -->
+            <article id="centres">
+
+                <img src="solution-exposition.webp"
+                     alt="Stand minimaliste présentant des créations artisanales"
+                     loading="lazy">
+
+                <div>
+
+                    <h3>Donner vie aux espaces</h3>
+
+                    <p>
+                        Publiez vos stands, collaborez avec
+                        les artisans et organisez vos activités.
+                    </p>
+
+                    <a class="btn" href="#contact">
+                        En savoir plus ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="cta">
+
+            <div>
+
+                <h2>
+                    Construisons ensemble les expériences
+                    de demain.
+                </h2>
+
+                <a class="btn white" href="#contact">
+                    Rejoindre l’aventure ↗
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOTRE APPLICATION -->
+        <section class="wrap application" id="application">
+
+            <p class="eyebrow">NOTRE APPLICATION</p>
+
+            <h2>Tout un écosystème au creux de votre main.</h2>
+
+            <div class="phones">
+
+                <img src="artisan.png"
+                     alt="Interface artisan"
+                     loading="lazy">
+
+                <img src="parent.png"
+                     alt="Interface parent"
+                     loading="lazy">
+
+                <img src="centre.png"
+                     alt="Interface gestionnaire"
+                     loading="lazy">
+
+            </div>
+
+            <p>
+                Découvrez, réservez, créez et gérez vos
+                activités depuis un même espace.
+            </p>
+
+        </section>
+
+
+        <!-- FAQ -->
+        <section class="wrap faq">
+
+            <h2>Vous avez des questions ?</h2>
+
+            <details>
+
+                <summary>
+                    À qui s’adresse la plateforme ?
+                </summary>
+
+                <p>
+                    Aux parents, artisans et gestionnaires
+                    de centres de loisirs.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Comment rejoindre le projet ?
+                </summary>
+
+                <p>
+                    Utilisez le formulaire de contact pour
+                    préparer votre prise de contact.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Quand sera disponible l’application ?
+                </summary>
+
+                <p>
+                    La date de lancement reste à confirmer.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Comment Athar se rémunère-t-elle ?
+                </summary>
+
+                <p>
+                    Athar prélève une commission sur chaque
+                    transaction payante réalisée via la plateforme.
+                    Lorsqu’un organisateur propose des stands à
+                    la location et qu’un artisan en réserve un,
+                    une commission s’applique au paiement de la
+                    location. Ce principe s’applique également
+                    aux réservations payantes d’ateliers.
+                    Les taux de commission seront précisés
+                    avant le lancement.
+                </p>
+
+            </details>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="wrap contact type-contact" id="contact">
+
+            <div class="type-intro">
+
+                <p class="eyebrow">CONTACT</p>
+
+                <h2>
+                    CRÉONS<br>
+                    <em>Q</em>UELQUE CHOSE<br>
+                    ENSEMBLE.
+                </h2>
+
+                <p>
+                    Parents, artisans, gestionnaires ou partenaires :
+                    partageons nos idées et donnons vie aux
+                    expériences de demain.
+                </p>
+
+            </div>
+
+
+            <!-- Formulaire de contact -->
+            <form id="form" class="type-form">
+
+                <label>
+
+                    <span>DE</span>
+
+                    <input required
+                           type="email"
+                           name="email"
+                           autocomplete="email"
+                           placeholder="Votre adresse e-mail">
+
+                </label>
+
+                <label>
+
+                    <span>NOM</span>
+
+                    <input required
+                           name="nom"
+                           autocomplete="name"
+                           placeholder="Votre nom et prénom">
+
+                </label>
+
+                <label>
+
+                    <span>SUJET</span>
+
+                    <select required name="profil">
+
+                        <option value="">
+                            Choisissez votre profil
+                        </option>
+
+                        <option>Parent</option>
+                        <option>Artisan</option>
+                        <option>Gestionnaire</option>
+                        <option>Partenaire</option>
+                        <option>Autre</option>
+
+                    </select>
+
+                </label>
+
+                <label>
+
+                    <span>MESSAGE</span>
+
+                    <textarea required
+                              name="message"
+                              rows="4"
+                              placeholder="Parlez-nous de votre projet…"></textarea>
+
+                </label>
+
+                <button class="type-send" type="submit">
+                    PRÉPARER MON MESSAGE ↗
+                </button>
+
+                <p id="status" role="status"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="organic-footer">
+
+        <!-- Forme organique supérieure -->
+        <svg class="organic-edge"
+             viewBox="0 0 1440 100"
+             preserveAspectRatio="none"
+             aria-hidden="true">
+
+            <path fill="currentColor"
+                  d="M0 65
+                     C240 65 330 0 650 0
+                     S1110 95 1440 30
+                     V100 H0 Z"/>
+
+        </svg>
+
+
+        <div class="wrap organic-inner">
+
+            <div class="organic-top">
+
+                <!-- Logo et slogan -->
+                <div>
+
+                    <a class="organic-brand"
+                       href="#accueil"
+                       aria-label="ATHAR - Accueil">
+
+                        <img src="athar-blanc.svg"
+                             alt="ATHAR"
+                             width="110"
+                             height="146">
+
+                    </a>
+
+                    <p>
+                        Connecter les talents.<br>
+                        Transmettre les savoir-faire.<br>
+                        Créer de nouvelles expériences.
+                    </p>
+
+                </div>
+
+
+                <!-- Explorer -->
+                <div class="organic-links">
+
+                    <h3>Explorer</h3>
+
+                    <a href="#histoire">
+                        Notre concept
+                    </a>
+
+                    <a href="#ecosysteme">
+                        Notre écosystème
+                    </a>
+
+                    <a href="#application">
+                        Notre application
+                    </a>
+
+                </div>
+
+
+                <!-- Notre communauté -->
+                <div class="organic-links">
+
+                    <h3>Notre communauté</h3>
+
+                    <a href="#parents">Parents</a>
+
+                    <a href="#artisans">Artisans</a>
+
+                    <a href="#centres">Gestionnaires</a>
+
+                </div>
+
+
+                <!-- Contact et téléchargement -->
+                <div class="organic-links">
+
+                    <h3>Restons en contact</h3>
+
+                    <a href="#contact">
+                        Nous contacter ↗
+                    </a>
+
+                    <a href="#contact">
+                        Rejoindre l’aventure ↗
+                    </a>
+
+
+                    <!-- Téléchargement de l'application -->
+                    <p class="store-title">
+                        Téléchargez l’application maintenant
+                    </p>
+
+                    <div class="store-downloads"
+                         aria-label="Téléchargement de l’application — bientôt disponible">
+
+                        <!-- App Store -->
+                        <span class="store-badge">
+
+                            <svg viewBox="0 0 24 24"
+                                 aria-hidden="true">
+
+                                <path fill="currentColor"
+                                      d="M17.1 12.3
+                                         c0-2 1.6-3 1.7-3.1
+                                         -1-1.5-2.6-1.7-3.2-1.7
+                                         -1.4-.2-2.6.8-3.3.8
+                                         -.7 0-1.8-.8-2.9-.8
+                                         -1.5 0-2.9.9-3.7 2.2
+                                         -1.6 2.8-.4 7 1.2 9.2
+                                         .8 1.1 1.7 2.3 2.9 2.2
+                                         1.1 0 1.6-.7 3-.7
+                                         s1.8.7 3 .7
+                                         c1.2 0 2-1.1 2.8-2.2
+                                         .9-1.3 1.3-2.6 1.3-2.7
+                                         -.1 0-2.8-1.1-2.8-3.9z
+                                         M15 6
+                                         c.7-.9 1.2-2 1.1-3.2
+                                         -1 .1-2.3.7-3 1.6
+                                         -.7.7-1.2 1.9-1.1 3
+                                         1.1.1 2.3-.6 3-1.4z"/>
+
+                            </svg>
+
+                            <span>
+                                <small>Bientôt sur</small>
+                                <strong>App Store</strong>
+                            </span>
+
+                        </span>
+
+
+                        <!-- Google Play -->
+                        <span class="store-badge">
+
+                            <svg viewBox="0 0 24 24"
+                                 aria-hidden="true">
+
+                                <path fill="#31c5f4"
+                                      d="M3 2v20l11-10z"/>
+
+                                <path fill="#45d38b"
+                                      d="M3 2l14 7-3 3z"/>
+
+                                <path fill="#ffca45"
+                                      d="M14 12l3-3 5 3-5 3z"/>
+
+                                <path fill="#f45b62"
+                                      d="M3 22l14-7-3-3z"/>
+
+                            </svg>
+
+                            <span>
+                                <small>Bientôt sur</small>
+                                <strong>Google Play</strong>
+                            </span>
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Copyright -->
+            <div class="organic-bottom">
+
+                <small>© 2026 ATHAR</small>
+
+                <a href="#accueil">
+                    Retour en haut ↑
+                </a>
+
+            </div>
+
         </div>
-        <div class="hero-art">
-          <video class="arch hero-video" autoplay muted loop playsinline preload="metadata" poster="hero-poster.jpg" aria-label="Vidéo de présentation des activités créatives">
-            <source src="hero-video.mp4" type="video/mp4">
-          </video>
-          <img class="circle" src="hero-outils.webp" alt="Outils artisanaux en terre cuite">
-        </div>
-      </section>
-      <section class="story" id="histoire">
-        <div class="story-image">
-          <img src="story-broderie.webp" alt="Fils, tambours et ciseaux de broderie"></div>
-        <div class="story-copy"><p class="eyebrow">NOTRE HISTOIRE</p>
-          <h2>Tout commence par une rencontre.</h2>
-          <p>Des artisans passionnés, des familles curieuses et des centres de loisirs qui souhaitent diversifier leurs activités. 
-            Nous avons imaginé un espace pour les réunir et créer de nouvelles opportunités de transmission.</p>
-        </div>
-      </section>
-      <section class="wrap benefits">
-        <p class="eyebrow">NOTRE AMBITION</p>
-        <h2>Pourquoi notre plateforme ?</h2>
-        <div class="three"><article><svg class="value-art" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-          <path pathLength="1" d="M50 80 C15 80 9 50 24 30 C40 8 76 15 83 40 C91 64 65 56 65 70 C65 80 56 84 50 80 M29 39 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M43 26 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M61 32 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M24 56 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 M50 65 L79 17 L84 20 L57 69 Q49 82 45 77 Z"/></svg><h3>Créativité</h3><p>Éveiller la curiosité et découvrir de nouvelles disciplines.</p>
-        </article>
-          <article>
-            <svg class="value-art" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-              <path pathLength="1" d="M10 75 L25 55 Q32 48 42 52 L54 58 Q60 65 52 67 L39 62 M25 55 L16 45 M10 75 L26 88 L43 76 L65 75 Q73 74 88 59 Q93 52 85 51 L66 64 L53 66 M50 44 C12 22 42 4 50 23 C62 4 90 23 50 44 Z"/></svg><h3>Transmission</h3>
-            <p>Valoriser les savoir-faire et les partager entre générations.</p>
-          </article>
-          <article>
-            <svg class="value-art" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-              <path pathLength="1" d="M50 16 a9 9 0 1 1 0 18 a9 9 0 1 1 0 -18 M20 35 a8 8 0 1 1 0 16 a8 8 0 1 1 0 -16 M80 35 a8 8 0 1 1 0 16 a8 8 0 1 1 0 -16 M35 65V52Q35 39 50 39Q65 39 65 52V65 M7 79V67Q7 55 20 55Q33 55 35 65L50 77L65 65Q67 55 80 55Q93 55 93 67V79"/></svg>
-            <h3>Connexion</h3>
-            <p>Créer des rencontres et des opportunités locales.</p>
-          </article>
-        </div></section><section class="ecosystem" id="ecosysteme"><div class="wrap"><p class="eyebrow">TROIS UNIVERS</p><h2>Notre écosystème</h2><div class="three cards"><article><img src="ecosysteme-parents.webp" alt="Enfants participant à un atelier de peinture" loading="lazy"><div><h3>Parents</h3><p>Offrez à vos enfants des expériences enrichissantes.</p></div><a class="btn white" href="#parents">Découvrir ↗</a></article><article><img src="ecosysteme-artisans.webp" alt="Artiste réalisant un dessin à son bureau" loading="lazy"><div><h3>Artisans</h3><p>Partagez votre passion et développez votre activité.</p></div><a class="btn white" href="#artisans">Découvrir ↗</a></article><article><img src="ecosysteme-gestionnaires.webp" alt="Atelier de peinture équipé de chevalets" loading="lazy"><div><h3>Gestionnaires</h3><p>Donnez vie à vos espaces et à vos programmes.</p></div><a class="btn white" href="#centres">Découvrir ↗</a></article></div></div></section><section class="wrap services" id="fonctionnement"><p class="eyebrow">NOTRE SOLUTION</p><h2>Une plateforme, plusieurs possibilités.</h2><article id="parents"><img src="solution-atelier.webp" alt="Atelier artistique lumineux avec tables et fournitures" loading="lazy"><div><h3>Découvrir des ateliers</h3><p>Explorez les activités, choisissez un atelier adapté et réservez votre expérience.</p><a class="btn" href="#contact">En savoir plus ↗</a></div></article><article id="artisans"><img src="solution-creations.webp" alt="Collection de bols et objets en céramique artisanale" loading="lazy"><div><h3>Partager son savoir-faire</h3><p>Créez votre profil, trouvez un espace, proposez vos ateliers et valorisez vos créations.</p><a class="btn" href="#contact">En savoir plus ↗</a></div></article><article id="centres"><img src="solution-exposition.webp" alt="Stand minimaliste présentant des créations artisanales" loading="lazy"><div><h3>Donner vie aux espaces</h3><p>Publiez vos stands, collaborez avec les artisans et organisez vos activités.</p><a class="btn" href="#contact">En savoir plus ↗</a></div></article></section><section class="cta"><div><h2>Construisons ensemble les expériences de demain.</h2><a class="btn white" href="#contact">Rejoindre l’aventure ↗</a></div></section><section class="wrap application" id="application"><p class="eyebrow">NOTRE APPLICATION</p><h2>Tout un écosystème au creux de votre main.</h2><div class="phones"><img src="artisan.png" alt="Interface artisan" loading="lazy"><img src="parent.png" alt="Interface parent" loading="lazy"><img src="centre.png" alt="Interface gestionnaire" loading="lazy"></div><p>Découvrez, réservez, créez et gérez vos activités depuis un même espace.</p></section><section class="wrap faq"><h2>Vous avez des questions ?</h2><details><summary>À qui s’adresse la plateforme ?</summary><p>Aux parents, artisans et gestionnaires de centres de loisirs.</p></details><details><summary>Comment rejoindre le projet ?</summary><p>Utilisez le formulaire de contact pour préparer votre prise de contact.</p></details><details><summary>Quand sera disponible l’application ?</summary><p>La date de lancement reste à confirmer.</p></details></section><section class="wrap contact type-contact" id="contact"><div class="type-intro"><p class="eyebrow">CONTACT</p><h2>CRÉONS<br><em>Q</em>UELQUE CHOSE<br>ENSEMBLE.</h2><p>Parents, artisans, gestionnaires ou partenaires : partageons nos idées et donnons vie aux expériences de demain.</p></div><form id="form" class="type-form"><label><span>DE</span><input required type="email" name="email" autocomplete="email" placeholder="Votre adresse e-mail"></label><label><span>NOM</span><input required name="nom" autocomplete="name" placeholder="Votre nom et prénom"></label><label><span>SUJET</span><select required name="profil"><option value="">Choisissez votre profil</option><option>Parent</option><option>Artisan</option><option>Gestionnaire</option><option>Partenaire</option><option>Autre</option></select></label><label><span>MESSAGE</span><textarea required name="message" rows="4" placeholder="Parlez-nous de votre projet…"></textarea></label><button class="type-send" type="submit">PRÉPARER MON MESSAGE ↗</button><p id="status" role="status"></p></form></section></main><footer class="organic-footer"><svg class="organic-edge" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 65C240 65 330 0 650 0S1110 95 1440 30V100H0Z"/></svg><div class="wrap organic-inner"><div class="organic-top"><div><a class="organic-brand" href="#accueil" aria-label="ATHAR - Accueil"><img src="athar-blanc.svg" alt="ATHAR" width="110" height="146"></a><p>Connecter les talents.<br>Transmettre les savoir-faire.<br>Créer de nouvelles expériences.</p></div><div class="organic-links"><h3>Explorer</h3><a href="#histoire">Notre concept</a><a href="#ecosysteme">Notre écosystème</a><a href="#application">Notre application</a></div><div class="organic-links"><h3>Notre communauté</h3><a href="#parents">Parents</a><a href="#artisans">Artisans</a><a href="#centres">Gestionnaires</a></div><div class="organic-links"><h3>Restons en contact</h3><a href="#contact">Nous contacter ↗</a><a href="#contact">Rejoindre l’aventure ↗</a></div></div><div class="organic-bottom"><small>© 2026 ATHAR</small><a href="#accueil">Retour en haut ↑</a></div></div></footer></body></html>
+
+    </footer>
+
+</body>
+
+</html>
